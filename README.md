@@ -99,4 +99,4 @@ Password: admin123
 
 ## Author
 
-Humaira — Python Development Intern, Aptura Tech Solutions (Batch 02)
+Humaira Kiran
